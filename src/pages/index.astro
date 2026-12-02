@@ -551,7 +551,7 @@ import Layout from "../layouts/Layout.astro";
                         1. Install build dependencies
                     </h3>
                     <div class="grid gap-5 lg:grid-cols-3">
-                        <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-6">
+                        <div class="min-w-0 rounded-2xl border border-white/10 bg-white/[0.03] p-6">
                             <h4 class="mb-4 font-semibold text-white">Debian / Ubuntu / Kubuntu</h4>
                             <pre class="overflow-x-auto text-sm leading-7 text-slate-300"><code>sudo apt update
 sudo apt install \
@@ -563,7 +563,7 @@ sudo apt install \
   libudev-dev libevdev-dev</code></pre>
                         </div>
 
-                        <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-6">
+                        <div class="min-w-0 rounded-2xl border border-white/10 bg-white/[0.03] p-6">
                             <h4 class="mb-4 font-semibold text-white">Fedora</h4>
                             <pre class="overflow-x-auto text-sm leading-7 text-slate-300"><code>sudo dnf install \
   gcc gcc-c++ cmake \
@@ -575,7 +575,7 @@ sudo apt install \
   systemd-devel libevdev-devel</code></pre>
                         </div>
 
-                        <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-6">
+                        <div class="min-w-0 rounded-2xl border border-white/10 bg-white/[0.03] p-6">
                             <h4 class="mb-4 font-semibold text-white">Arch Linux / EndeavourOS</h4>
                             <pre class="overflow-x-auto text-sm leading-7 text-slate-300"><code>sudo pacman -S \
   base-devel cmake \
@@ -601,7 +601,7 @@ sudo apt install \
                 </div>
 
                 <div class="mt-16 grid gap-10 lg:grid-cols-[1fr_0.85fr]">
-                    <div>
+                    <div class="min-w-0">
                         <h3 class="mb-6 text-xl font-semibold text-white">
                             2. Clone and build
                         </h3>
@@ -626,7 +626,7 @@ cmake --build build -j$(nproc)</code></pre>
   --prefix "$(pwd)/build/test-install"</code></pre>
                     </div>
 
-                    <div>
+                    <div class="min-w-0">
                         <h3 class="mb-6 text-xl font-semibold text-white">
                             4. Install KDE KeyCast
                         </h3>

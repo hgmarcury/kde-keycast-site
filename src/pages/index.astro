@@ -49,7 +49,7 @@ import Layout from "../layouts/Layout.astro";
         <section class="mx-auto flex w-full max-w-7xl flex-1 flex-col items-center justify-center px-6 pb-28 pt-16 text-center lg:px-10">
             <div class="mb-8 inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-blue-400/5 px-4 py-2 text-xs font-medium tracking-wide text-blue-300">
                 <span class="h-2 w-2 rounded-full bg-blue-400 shadow-[0_0_12px_#60a5fa]"></span>
-                Built for KDE Plasma · Wayland
+                KDE KeyCast 1.3.0 · Native KWin input
             </div>
 
             <div class="relative mb-9">
@@ -257,8 +257,8 @@ import Layout from "../layouts/Layout.astro";
                             KDE Integration
                         </h3>
                         <p class="mt-3 text-sm leading-7 text-slate-400">
-                            Designed for KDE Plasma, with a system tray icon and
-                            optional KWin integration.
+                            Designed for KDE Plasma, with a system tray icon and native
+                            KWin input integration.
                         </p>
                     </article>
                 </div>
@@ -349,8 +349,8 @@ import Layout from "../layouts/Layout.astro";
 
                     <p class="mx-auto mt-6 max-w-2xl text-base leading-8 text-slate-400">
                         KDE KeyCast integrates into your Plasma desktop with a
-                        system tray icon and optional KWin integration, keeping
-                        your keyboard and mouse visualizer close at hand.
+                        system tray icon and a native KWin input backend,
+                        keeping your keyboard and mouse visualizer close at hand.
                     </p>
                 </div>
 
@@ -380,11 +380,11 @@ import Layout from "../layouts/Layout.astro";
 
                     <div class="rounded-2xl border border-white/5 bg-white/[0.025] p-6">
                         <h3 class="text-sm font-semibold text-white">
-                            Optional KWin integration
+                            Native KWin input backend
                         </h3>
                         <p class="mt-2 text-sm leading-7 text-slate-400">
-                            Add the optional KWin integration to control the
-                            visualizer's always-on-top behavior.
+                            KWin provides the native keyboard and mouse event source
+                            used by KDE KeyCast on Plasma Wayland.
                         </p>
                     </div>
                 </div>
@@ -400,7 +400,7 @@ import Layout from "../layouts/Layout.astro";
 
                 <div class="mb-12 text-center">
                     <p class="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-cyan-400">
-                        Native packages · Version 1.2.0
+                        Native packages · Version 1.3.0
                     </p>
                     <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">
                         Your desktop. Your distribution.
@@ -420,9 +420,9 @@ import Layout from "../layouts/Layout.astro";
                         <p class="mb-5 min-h-12 text-sm leading-relaxed text-slate-400">
                             Arch-based systems. Package tested on EndeavourOS KDE.
                         </p>
-                        <code class="block overflow-x-auto rounded-lg bg-slate-950 p-3 text-xs text-cyan-200">sudo pacman -U ./kde-keycast-1.2.0-1-x86_64.pkg.tar.zst</code>
+                        <code class="block overflow-x-auto rounded-lg bg-slate-950 p-3 text-xs text-cyan-200">sudo pacman -U ./kde-keycast-1.3.0-1-x86_64.pkg.tar.zst</code>
                         <a class="mt-5 inline-flex text-sm font-semibold text-cyan-400 transition hover:text-cyan-300"
-                           href="https://github.com/hgmarcury/kde-keycast/releases/download/v1.2.0/kde-keycast-1.2.0-1-x86_64.pkg.tar.zst">
+                           href="https://github.com/hgmarcury/kde-keycast/releases/download/v1.3.0/kde-keycast-1.3.0-1-x86_64.pkg.tar.zst">
                             Download package →
                         </a>
                     </article>
@@ -435,9 +435,9 @@ import Layout from "../layouts/Layout.astro";
                         <p class="mb-5 min-h-12 text-sm leading-relaxed text-slate-400">
                             Native RPM package for Fedora KDE.
                         </p>
-                        <code class="block overflow-x-auto rounded-lg bg-slate-950 p-3 text-xs text-cyan-200">sudo dnf install ./kde-keycast-1.2.0-2.fc45.x86_64.rpm</code>
+                        <code class="block overflow-x-auto rounded-lg bg-slate-950 p-3 text-xs text-cyan-200">sudo dnf install ./kde-keycast-1.3.0-1.fc45.x86_64.rpm</code>
                         <a class="mt-5 inline-flex text-sm font-semibold text-cyan-400 transition hover:text-cyan-300"
-                           href="https://github.com/hgmarcury/kde-keycast/releases/download/v1.2.0/kde-keycast-1.2.0-2.fc45.x86_64.rpm">
+                           href="https://github.com/hgmarcury/kde-keycast/releases/download/v1.3.0/kde-keycast-1.3.0-1.fc45.x86_64.rpm">
                             Download package →
                         </a>
                     </article>
@@ -450,9 +450,9 @@ import Layout from "../layouts/Layout.astro";
                         <p class="mb-5 min-h-12 text-sm leading-relaxed text-slate-400">
                             Native package for rolling-release openSUSE systems.
                         </p>
-                        <code class="block overflow-x-auto rounded-lg bg-slate-950 p-3 text-xs text-cyan-200">sudo zypper install ./kde-keycast-1.2.0-1.x86_64.rpm</code>
+                        <code class="block overflow-x-auto rounded-lg bg-slate-950 p-3 text-xs text-cyan-200">sudo zypper install ./kde-keycast-1.3.0-1.x86_64.rpm</code>
                         <a class="mt-5 inline-flex text-sm font-semibold text-cyan-400 transition hover:text-cyan-300"
-                           href="https://github.com/hgmarcury/kde-keycast/releases/download/v1.2.0/kde-keycast-1.2.0-1.x86_64.rpm">
+                           href="https://github.com/hgmarcury/kde-keycast/releases/download/v1.3.0/kde-keycast-1.3.0-1.x86_64.rpm">
                             Download package →
                         </a>
                     </article>
@@ -465,24 +465,24 @@ import Layout from "../layouts/Layout.astro";
                         <p class="mb-5 min-h-12 text-sm leading-relaxed text-slate-400">
                             Debian package built for KDE neon.
                         </p>
-                        <code class="block overflow-x-auto rounded-lg bg-slate-950 p-3 text-xs text-cyan-200">sudo apt install ./kde-keycast_1.2.0-2+noble1_amd64.deb</code>
+                        <code class="block overflow-x-auto rounded-lg bg-slate-950 p-3 text-xs text-cyan-200">sudo apt install ./kde-keycast_1.3.0-1+noble1_amd64.deb</code>
                         <a class="mt-5 inline-flex text-sm font-semibold text-cyan-400 transition hover:text-cyan-300"
-                           href="https://github.com/hgmarcury/kde-keycast/releases/download/v1.2.0/kde-keycast_1.2.0-2%2Bnoble1_amd64.deb">
+                           href="https://github.com/hgmarcury/kde-keycast/releases/download/v1.3.0/kde-keycast_1.3.0-1%2Bnoble1_amd64.deb">
                             Download package →
                         </a>
                     </article>
 
                     <article class="rounded-2xl border border-slate-700/70 bg-slate-900/60 p-6">
                         <div class="mb-4 flex items-center justify-between">
-                            <h3 class="text-xl font-semibold text-white">Kubuntu 26.04.1 LTS</h3>
+                            <h3 class="text-xl font-semibold text-white">Kubuntu 26.04</h3>
                             <span class="rounded-full bg-slate-800 px-3 py-1 text-xs text-cyan-300">DEB</span>
                         </div>
                         <p class="mb-5 min-h-12 text-sm leading-relaxed text-slate-400">
                             Native Debian package for Kubuntu.
                         </p>
-                        <code class="block overflow-x-auto rounded-lg bg-slate-950 p-3 text-xs text-cyan-200">sudo apt install ./kde-keycast_1.2.0-1_amd64.deb</code>
+                        <code class="block overflow-x-auto rounded-lg bg-slate-950 p-3 text-xs text-cyan-200">sudo apt install ./kde-keycast_1.3.0-1+resolute1_amd64.deb</code>
                         <a class="mt-5 inline-flex text-sm font-semibold text-cyan-400 transition hover:text-cyan-300"
-                           href="https://github.com/hgmarcury/kde-keycast/releases/download/v1.2.0/kde-keycast_1.2.0-1_amd64.deb">
+                           href="https://github.com/hgmarcury/kde-keycast/releases/download/v1.3.0/kde-keycast_1.3.0-1%2Bresolute1_amd64.deb">
                             Download package →
                         </a>
                     </article>
@@ -505,7 +505,7 @@ import Layout from "../layouts/Layout.astro";
                         </p>
                     </div>
                     <a class="text-sm font-semibold text-cyan-400 transition hover:text-cyan-300"
-                       href="https://github.com/hgmarcury/kde-keycast/releases/download/v1.2.0/SHA256SUMS">
+                       href="https://github.com/hgmarcury/kde-keycast/releases/download/v1.3.0/SHA256SUMS">
                         Download SHA256SUMS →
                     </a>
                 </div>
@@ -518,7 +518,7 @@ import Layout from "../layouts/Layout.astro";
                     </a>
                     <span class="mx-2 text-slate-600">·</span>
                     <a class="font-semibold text-cyan-400 transition hover:text-cyan-300"
-                       href="https://github.com/hgmarcury/kde-keycast/releases/tag/v1.2.0">
+                       href="https://github.com/hgmarcury/kde-keycast/releases/tag/v1.3.0">
                         All release files →
                     </a>
                 </p>
@@ -555,33 +555,28 @@ import Layout from "../layouts/Layout.astro";
                             <h4 class="mb-4 font-semibold text-white">Debian / Ubuntu / Kubuntu</h4>
                             <pre class="overflow-x-auto text-sm leading-7 text-slate-300"><code>sudo apt update
 sudo apt install \
-  build-essential \
-  cmake extra-cmake-modules \
-  pkg-config qt6-base-dev \
-  libxkbcommon-dev \
-  libwayland-dev libinput-dev \
-  libudev-dev libevdev-dev</code></pre>
+  build-essential cmake extra-cmake-modules \
+  pkgconf qt6-base-dev qt6-tools-dev kwin-dev \
+  libxkbcommon-dev libwayland-dev libevdev-dev</code></pre>
                         </div>
 
                         <div class="min-w-0 rounded-2xl border border-white/10 bg-white/[0.03] p-6">
                             <h4 class="mb-4 font-semibold text-white">Fedora</h4>
                             <pre class="overflow-x-auto text-sm leading-7 text-slate-300"><code>sudo dnf install \
-  gcc gcc-c++ cmake \
-  extra-cmake-modules \
+  gcc gcc-c++ cmake extra-cmake-modules \
   pkgconf-pkg-config \
-  qt6-qtbase-devel \
-  libxkbcommon-devel \
-  wayland-devel libinput-devel \
-  systemd-devel libevdev-devel</code></pre>
+  qt6-qtbase-devel qt6-qttools-devel qt6-qtdeclarative-devel \
+  kwin-devel kf6-kconfig-devel kf6-kcoreaddons-devel \
+  kf6-kwindowsystem-devel libxkbcommon-devel \
+  wayland-devel libevdev-devel</code></pre>
                         </div>
 
                         <div class="min-w-0 rounded-2xl border border-white/10 bg-white/[0.03] p-6">
                             <h4 class="mb-4 font-semibold text-white">Arch Linux / EndeavourOS</h4>
                             <pre class="overflow-x-auto text-sm leading-7 text-slate-300"><code>sudo pacman -S \
-  base-devel cmake \
-  extra-cmake-modules pkgconf \
-  qt6-base libxkbcommon \
-  wayland libinput libevdev</code></pre>
+  base-devel cmake extra-cmake-modules pkgconf \
+  qt6-base qt6-tools kwin \
+  libxkbcommon wayland libevdev</code></pre>
                             <p class="mt-4 text-xs leading-relaxed text-slate-500">
                                 EndeavourOS is tested; a clean Arch Linux installation
                                 has not yet been tested.
@@ -607,7 +602,7 @@ sudo apt install \
                         </h3>
                         <p class="mb-5 leading-relaxed text-slate-400">
                             Clone the repository and compile the application
-                            and its bundled input backend:
+                            and the native KWin input backend:
                         </p>
                         <pre class="overflow-x-auto rounded-2xl border border-white/10 bg-[#050914] p-6 text-sm leading-7 text-slate-300"><code>git clone https://github.com/hgmarcury/kde-keycast.git
 cd kde-keycast
@@ -644,27 +639,26 @@ cmake --build build -j$(nproc)</code></pre>
 
                         <div class="mt-8 rounded-2xl border border-cyan-400/20 bg-cyan-400/[0.05] p-6">
                             <h4 class="font-semibold text-white">
-                                Input permissions and KDE integration
+                                Native KWin input integration
                             </h4>
                             <p class="mt-3 text-sm leading-relaxed text-slate-400">
-                                KDE KeyCast needs permission to read input devices.
-                                For a system-wide installation, the optional
-                                permissions helper can configure a dedicated
-                                <code class="text-cyan-300">kde-keycast</code>
-                                group and Polkit rule after your confirmation:
-                            </p>
-                            <pre class="mt-4 overflow-x-auto text-sm leading-7 text-slate-300"><code>configure-kde-keycast-permissions</code></pre>
-                            <p class="mt-4 text-sm leading-relaxed text-slate-400">
-                                Only authorize users you trust. Log out and back
-                                in after group membership changes.
+                                KDE KeyCast uses KWin as its native input event
+                                source. It does not read <code class="text-cyan-300">/dev/input</code>
+                                directly, so no input group membership or
+                                additional input-device permissions are required.
                             </p>
                             <p class="mt-4 text-sm leading-relaxed text-slate-400">
-                                Manual CMake installations include the KWin
-                                integration files, but may require additional
-                                configuration. The cursor effect is optional
-                                and remains disabled until enabled with
+                                The KWin effect is required for keyboard and
+                                mouse event capture. Its visual cursor effect
+                                is optional and can be enabled or disabled with
                                 <strong class="text-slate-200">Show mouse</strong>
                                 in KDE KeyCast.
+                            </p>
+                            <p class="mt-4 text-sm leading-relaxed text-slate-400">
+                                Native packages install the KWin integration
+                                automatically. Manual CMake installations include
+                                the integration files but may require additional
+                                configuration.
                             </p>
                         </div>
                     </div>
@@ -678,13 +672,6 @@ cmake --build build -j$(nproc)</code></pre>
                         rel="noopener noreferrer"
                         class="text-cyan-400 transition hover:text-cyan-300"
                     >full build instructions</a>,
-                    <a
-                        href="https://github.com/hgmarcury/kde-keycast#input-device-permissions"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="text-cyan-400 transition hover:text-cyan-300"
-                    >input permissions</a>
-                    and
                     <a
                         href="https://github.com/hgmarcury/kde-keycast#kwin-integration"
                         target="_blank"
